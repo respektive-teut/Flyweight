@@ -1,0 +1,10 @@
+D:\колледж\КПЗ\Flyweight\Flyweight\bin\Debug\Flyweight.exe.config
+D:\колледж\КПЗ\Flyweight\Flyweight\bin\Debug\Flyweight.exe
+D:\колледж\КПЗ\Flyweight\Flyweight\bin\Debug\Flyweight.pdb
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.csproj.AssemblyReference.cache
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.Form1.resources
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.Properties.Resources.resources
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.csproj.GenerateResource.cache
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.csproj.CoreCompileInputs.cache
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.exe
+D:\колледж\КПЗ\Flyweight\Flyweight\obj\Debug\Flyweight.pdb
